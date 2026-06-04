@@ -1,6 +1,6 @@
 # TMS Backend
 
-Backend API for TMS (Travel Management System) - Currently supporting contact form submissions and management.
+Backend API for TMS (The Magic Smudge) - Currently supporting contact form submissions and management.
 
 ## Features
 
@@ -76,8 +76,8 @@ Content-Type: application/json
   "name": "John Doe",
   "email": "john@example.com",
   "phone": "+1234567890",
-  "subject": "Travel Inquiry",
-  "message": "I would like to inquire about your travel packages..."
+  "subject": "Availability Inquiry",
+  "message": "I would like to inquire about your packages..."
 }
 ```
 
@@ -91,8 +91,8 @@ Content-Type: application/json
     "name": "John Doe",
     "email": "john@example.com",
     "phone": "+1234567890",
-    "subject": "Travel Inquiry",
-    "message": "I would like to inquire about your travel packages...",
+    "subject": "Availability Inquiry",
+    "message": "I would like to inquire about your packages...",
     "status": "new",
     "createdAt": "2024-01-15T10:30:00Z",
     "updatedAt": "2024-01-15T10:30:00Z"
@@ -122,7 +122,7 @@ Content-Type: application/json
 
 {
   "status": "reviewed",
-  "notes": "Customer interested in summer packages"
+  "notes": "Customer interested in packages"
 }
 ```
 
